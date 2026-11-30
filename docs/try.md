@@ -293,15 +293,7 @@ Caretta plans a path and drives there. The terminal shows when it arrives:
 <div class="fsr-help"><strong>Having a problem?</strong> Ask us on <a href="https://discord.gg/NCBbzgu32" target="_blank" rel="noopener">Discord</a>.</div>
 ```
 
-```{raw} html
-<div class="fsr-mobile-only">
-```
-
-```{include} _snippets/signup-small.md
-```
-
-```{raw} html
-</div>
+```{include} _snippets/kit-early-access.md
 ```
 
 ```{raw} html
