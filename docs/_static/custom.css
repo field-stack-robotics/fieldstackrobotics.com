@@ -561,3 +561,21 @@ html[data-theme="dark"] .fsr-help { background: #3a1d1b; color: #f5b7b0; }
 .bd-footer, .bd-footer p, .bd-footer a { font-size: 0.75rem; }
 .bd-footer p { color: var(--pst-color-text-muted); }
 .fsr-caption { margin: -0.7rem 0 1.4rem; text-align: center; font-size: 0.85rem; color: var(--pst-color-text-muted); }   /* under a video in a post */
+
+/* Caretta page: the three Gazebo worlds, same width as the videos above, each in its own box */
+.fsr-worlds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 1.2rem 0; }   /* as wide as the text */
+.fsr-worlds figure { margin: 0; padding: 8px 8px 6px; border: 1px solid var(--pst-color-border); border-radius: 12px; text-align: center; }
+.fsr-worlds img { display: block; width: 100%; border-radius: 8px; }
+.fsr-worlds figcaption { margin-top: 6px; font-size: 0.9rem; }
+@media (max-width: 600px) { .fsr-worlds { grid-template-columns: 1fr; } }
+
+/* Caretta page: pictures and videos as wide as the text */
+.fsr-wide img, .fsr-wide video { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }   /* lower: top and bottom trimmed a little */
+
+/* Left sidebar: the column (and its color) runs the full page height, and the search + menu
+   inside it stay in place while the page scrolls, also at the very bottom of the page. */
+@media (min-width: 960px) {
+  .bd-sidebar-primary { position: static; align-self: stretch; height: auto; max-height: none; overflow: visible; }
+  .bd-sidebar-primary .sidebar-primary-items__start { position: sticky; top: calc(var(--pst-header-height) + 1.2rem);
+    max-height: calc(100vh - var(--pst-header-height) - 2.4rem); overflow-y: auto; }
+}

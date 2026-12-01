@@ -1,4 +1,4 @@
-<!-- Kit early access box, end of the Contact and Try pages on phones (on wide screens the right card has it).
+<!-- Kit early access box, end of the Contact, Try and Caretta pages on phones (on wide screens the right card has it).
      Kit form 10245678 ("Caretta kit early access"), same as _templates/sidebar-card.html; _static/signup.js sends it. -->
 <div class="fsr-mobile-only">
 <div class="signup signup--small">

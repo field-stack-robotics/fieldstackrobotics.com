@@ -23,7 +23,7 @@ html_theme = "pydata_sphinx_theme"
 html_title = "Field Stack Robotics"
 html_static_path = ["_static"]
 templates_path = ["_templates"]
-html_js_files = ["imu-widget.js", "sidebar-state.js", "sidebar-steps.js", "heading-chart.js", "signup.js", "external-links.js", "clean-hash.js"]  # no #section in the address bar, home page IMU animation, left sidebar open/closed sections, left sidebar current step, heading error chart, email box, external links in a new tab
+html_js_files = ["imu-widget.js", "sidebar-state.js", "sidebar-steps.js", "heading-chart.js", "signup.js", "external-links.js", "clean-hash.js", "faq.js"]  # no #section in the address bar, home page IMU animation, left sidebar open/closed sections, left sidebar current step, heading error chart, email box, external links in a new tab, FAQ answers scroll into view
 # Visitor counts: Cloudflare Web Analytics (no cookies, so no cookie banner). Token from
 # dash.cloudflare.com -> Analytics & Logs -> Web Analytics -> fieldstackrobotics.com -> Manage site.
 html_js_files.append(("https://static.cloudflareinsights.com/beacon.min.js",
@@ -58,6 +58,7 @@ PUBLISHED_PAGES = {
     "contact",
     "join",
     "try",
+    "caretta",
     "blog/index",
     "blog/e-stop-once",
 }
@@ -152,8 +153,8 @@ _SIDEBAR_SUBLINK = _re.compile(r'(<li class="toctree-l[2-9][^"]*">)<a class="([^
 
 
 # Pages that are only in the top bar, not in the left sidebar.
-TOP_BAR_ONLY = {"blog/index", "contact"}
-TOP_BAR_PAGES = {"index", "try", "blog/index", "contact"}  # Home, Try it, Blog, Contact: no previous/next links
+TOP_BAR_ONLY = {"caretta", "blog/index", "contact"}
+TOP_BAR_PAGES = {"index", "try", "caretta", "blog/index", "contact"}  # Home, Try it, Caretta, Blog, Contact: no previous/next links
 
 
 def _try_steps(app, pagename):
@@ -281,6 +282,7 @@ PAGE_DESCRIPTIONS = {
              "to reliable autonomy in the real world.",
     "try": "Install Caretta, an open source ROS 2 robot, then drive, map and navigate it in Gazebo, "
            "step by step. Ubuntu 22.04 and ROS 2 Humble, no hardware needed.",
+    "caretta": "Caretta is an open-source ROS 2 robot kit. Try it in Gazebo today, then build the real one.",
     "blog/index": "Notes from building Caretta in public: what worked and what didn't.",
     "blog/e-stop-once": "Under CPU load, a single e-stop message failed to stop twist_mux 7 times out of 20. "
                         "What went wrong, and the simple fix.",

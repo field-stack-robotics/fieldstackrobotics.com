@@ -3,8 +3,8 @@
 {# Card at the top of the right sidebar. Change the text, link and button here.
    One email form per page: the Contact page has its own, so there the card points to Discord.
    Other pages with an email box in the text hide the email card (custom.css, .rln-card--email). #}
-{%- if pagename in ("contact", "try") %}
-{#- Contact and Try: early access to the Caretta kit, Kit form 10245678 ("Caretta kit early access"), not the newsletter form.
+{%- if pagename in ("contact", "try", "caretta") %}
+{#- Contact, Try and Caretta: early access to the Caretta kit, Kit form 10245678 ("Caretta kit early access"), not the newsletter form.
     Same box at the end of the page on phones (_snippets/kit-early-access.md). #}
 <div class="rln-card rln-card--kit">
   <p class="rln-card__title">Get the Caretta kit first</p>

@@ -87,6 +87,7 @@ Driving to a goal, indoors and outdoors
 :maxdepth: 2
 :hidden:
 
+Caretta <caretta>
 try
 Blog <blog/index>
 Contact <contact>
