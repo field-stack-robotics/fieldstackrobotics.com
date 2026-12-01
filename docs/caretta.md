@@ -1,7 +1,6 @@
 # Caretta: Open-Source ROS 2 Robot Kit
 
 Caretta is an open-source ROS 2 robot kit for indoor robotics. It is named after the loggerhead sea turtle (*Caretta caretta*), which nests on the beaches where it is built.
-It runs in simulation today. The physical kit is in development.
 
 ```{raw} html
 <p align="center" class="fsr-img fsr-wide"><img src="_static/caretta/caretta-open-source-ros2-robot-kit.png?v=2" alt="Caretta, an open-source ROS 2 robot kit with two wheels, a 2D LiDAR and an e-stop button" width="760"></p>
