@@ -257,8 +257,8 @@ html_theme_options = {
         "alt_text": "Field Stack Robotics - Home",
     },
     # Thin bar above the top bar on every page. Delete this line to hide it.
-    "announcement": '<span class="rln-ann-long">Building Caretta, our first robot kit, in the open. <a href="/try#meet-caretta">Meet Caretta →</a></span>'
-                    '<span class="rln-ann-short"><a href="/try#meet-caretta">Building Caretta, our first kit →</a></span>',  # short version on phones
+    "announcement": '<span class="rln-ann-long">Building Caretta, our first robot kit, in the open. <a href="/caretta">Meet Caretta →</a></span>'
+                    '<span class="rln-ann-short"><a href="/caretta">Building Caretta, our first kit →</a></span>',  # short version on phones
     "navbar_align": "left",
     "navbar_center": ["navbar-nav-home"],  # Home, Try it, Blog, Contact (_templates/navbar-nav-home.html)
     "navbar_end": ["navbar-github", "navbar-discord"],  # no light/dark button: the site is light only (_templates/layout.html)
