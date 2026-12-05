@@ -59,6 +59,8 @@ The step-by-step guide shows you how to run Caretta in simulation, from installa
 <p><a class="rln-card__button" href="try">Try Caretta</a></p>
 ```
 
+Teaching a club or class? [Request a free workshop →](https://forms.gle/tcUAAZQtHgBdUdGb8)
+
 ## 3. Specs
 
 The values below are taken from Caretta's robot model (URDF).

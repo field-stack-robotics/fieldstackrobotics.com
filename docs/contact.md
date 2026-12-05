@@ -18,6 +18,8 @@ Yes. The whole robot is open source, including the design files and the parts li
 
 :::{dropdown} Can I use Caretta in my class or lab?
 Yes. Start in the simulation with no hardware, then move on to the real robot. I'd love to hear how you use it.
+
+I also run a free 60-minute online workshop for clubs and labs. [Request a workshop →](https://forms.gle/tcUAAZQtHgBdUdGb8)
 :::
 
 ```{include} _snippets/kit-early-access.md
